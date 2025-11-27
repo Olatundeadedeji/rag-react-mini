@@ -10,12 +10,12 @@ Minimal Retrieval-Augmented Generation (RAG) project with a FastAPI backend and 
 ```
 v1-basic-rag/
   backend/
-    app/               # config, rag_pipeline, FastAPI app
-    data/docs/         # local .txt knowledge base
+    app/               
+    data/docs/        
     requirements.txt
     README.md
   frontend/
-    src/               # App.tsx, api.ts, main.tsx, styles
+    src/              
     package.json
     README.md
 ```
