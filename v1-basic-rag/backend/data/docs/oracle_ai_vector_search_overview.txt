@@ -1,0 +1,1 @@
+AI Vector Search in Oracle AI Database lets you store and query embeddings directly in database tables. It supports indexing with HNSW for fast approximate nearest neighbor search and uses SQL syntax for vector similarity operations.

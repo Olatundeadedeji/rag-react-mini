@@ -1,0 +1,49 @@
+Why Vector Databases are Used in RAG
+
+Vector databases are specialized databases designed to store and efficiently search high-dimensional vector embeddings. They are a critical component of RAG systems.
+
+What are Vector Embeddings?
+
+Vector embeddings are numerical representations of text (or other data) in a high-dimensional space. Similar concepts are positioned close to each other in this space, allowing for semantic similarity searches. For example, the embeddings for "dog" and "puppy" would be closer together than "dog" and "car".
+
+Why Use Vector Databases?
+
+1. Semantic Search: Unlike traditional keyword-based search, vector databases enable semantic search. This means you can find documents that are conceptually similar to a query, even if they don't share exact keywords.
+
+2. Scalability: Vector databases are optimized to handle millions or billions of vectors efficiently. They use specialized indexing techniques like HNSW (Hierarchical Navigable Small World) or IVF (Inverted File Index).
+
+3. Speed: Vector databases can perform similarity searches in milliseconds, even with large datasets. This is crucial for real-time applications.
+
+4. Flexibility: They can store metadata alongside vectors, allowing for filtered searches (e.g., "find similar documents from 2023").
+
+Popular Vector Databases:
+
+- Chroma: An open-source embedding database designed for AI applications. It's lightweight and easy to use, making it perfect for prototyping and small to medium-scale applications.
+
+- Pinecone: A fully managed vector database service with excellent performance and scalability.
+
+- Weaviate: An open-source vector database with built-in vectorization and hybrid search capabilities.
+
+- Milvus: A highly scalable open-source vector database designed for production environments.
+
+- Qdrant: A vector similarity search engine with a focus on performance and ease of use.
+
+How Vector Databases Work in RAG:
+
+1. Indexing Phase: Documents are converted to embeddings and stored in the vector database with their metadata.
+
+2. Query Phase: The user's question is converted to an embedding and compared against stored vectors using similarity metrics (typically cosine similarity or Euclidean distance).
+
+3. Retrieval: The k most similar vectors are retrieved along with their associated document chunks.
+
+4. Context Building: These chunks are assembled into context for the LLM to generate an answer.
+
+Chroma Specifics:
+
+Chroma is particularly popular for RAG applications because:
+- It supports in-memory and persistent storage
+- It has a simple Python API
+- It integrates seamlessly with LangChain
+- It can run locally without external dependencies
+- It supports filtering and metadata queries
+

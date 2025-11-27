@@ -1,0 +1,1 @@
+Common patterns include hybrid search by combining vector predicates with text filters, reranking the top-k candidates, and chunking documents before embedding. Good defaults are cosine distance, chunk sizes around 500-1000 tokens, and HNSW indexes tuned for your recall and latency goals.

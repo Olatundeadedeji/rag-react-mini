@@ -1,0 +1,1 @@
+To use AI Vector Search, generate embeddings in your app or with built-in model services, store them in a VECTOR column, and create a VECTOR INDEX. Queries use functions like VECTOR_DISTANCE or VECTOR_KNN to retrieve the top-k closest vectors alongside relational filters.

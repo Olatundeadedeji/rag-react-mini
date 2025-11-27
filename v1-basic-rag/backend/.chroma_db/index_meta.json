@@ -1,0 +1,6 @@
+{
+  "provider": "huggingface",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_model": "HuggingFaceH4/zephyr-7b-beta",
+  "llm_task": "conversational"
+}

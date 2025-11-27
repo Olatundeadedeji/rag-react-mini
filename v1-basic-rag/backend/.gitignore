@@ -1,0 +1,68 @@
+# --- Python basics ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Byte-compiled / optimized / DLL files
+*$py.class
+
+# --- Environments ---
+.venv/
+venv/
+env/
+ENV/
+.build/
+
+# --- FastAPI / Uvicorn / logs ---
+*.log
+uvicorn*.log
+
+# --- Dependency / build artifacts ---
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# --- Tests & coverage ---
+.pytest_cache/
+.coverage*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# --- Env & config files ---
+.env
+.env.*
+!.env.example
+*.local
+
+# --- Databases (if using SQLite etc.) ---
+*.db
+*.sqlite3
+
+# --- Static / media (if generated at runtime) ---
+/staticfiles/
+/media/
+
+# --- Docker ---
+*.pid
+docker-compose.override.yml
+
+# --- Alembic (optional) ---
+# Ignore cache, but keep migration scripts themselves
+alembic.ini
+alembic/versions/__pycache__/
